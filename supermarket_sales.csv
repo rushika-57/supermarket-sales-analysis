@@ -1,0 +1,501 @@
+InvoiceID,Date,Branch,City,Category,Product,CustomerType,PaymentMethod,Quantity,UnitPrice,Sales,Rating
+INV-1000,2026-01-23,C,Mumbai,Bakery,Muffin,Normal,Card,9,98.29,1017.3,3.5
+INV-1001,2026-01-11,B,Pune,Household,Tissue Paper,Member,Cash,1,71.88,71.88,4.2
+INV-1002,2026-02-09,C,Mumbai,Dairy,Butter,Member,Cash,4,39.03,179.54,3.8
+INV-1003,2026-01-14,C,Mumbai,Household,Cleaner,Normal,UPI,8,59.09,543.6,2.2
+INV-1004,2026-03-09,A,Delhi,Personal Care,Shampoo,Member,Cash,10,104.93,1049.32,3.1
+INV-1005,2026-01-19,C,Mumbai,Bakery,Cake,Normal,UPI,7,20.91,168.34,3.6
+INV-1006,2026-02-15,C,Mumbai,Household,Cleaner,Normal,Cash,10,78.38,901.33,3.9
+INV-1007,2026-03-09,C,Mumbai,Dairy,Butter,Member,Card,9,28.81,298.14,3.8
+INV-1008,2026-03-31,A,Delhi,Beverages,Juice,Member,UPI,10,30.8,308.04,3.7
+INV-1009,2026-01-22,B,Pune,Snacks,Namkeen,Normal,Card,3,14.21,42.62,3.9
+INV-1010,2026-03-25,B,Pune,Bakery,Cookies,Member,Card,8,24.94,199.51,4.4
+INV-1011,2026-03-18,C,Mumbai,Snacks,Popcorn,Normal,Cash,7,48.43,389.87,3.5
+INV-1012,2026-03-31,C,Mumbai,Household,Tissue Paper,Normal,UPI,4,72.38,332.93,3.9
+INV-1013,2026-01-31,C,Mumbai,Bakery,Bun,Member,UPI,1,35.09,40.35,3.6
+INV-1014,2026-02-17,B,Pune,Dairy,Butter,Member,UPI,4,85.83,343.33,3.5
+INV-1015,2026-02-12,A,Delhi,Personal Care,Face Wash,Normal,Cash,9,88.24,794.15,2.5
+INV-1016,2026-02-28,B,Pune,Personal Care,Face Wash,Member,Cash,8,115.35,922.79,3.3
+INV-1017,2026-03-30,A,Delhi,Bakery,Muffin,Member,Cash,2,102.43,204.87,3.0
+INV-1018,2026-01-22,C,Mumbai,Beverages,Bottled Water,Normal,Card,8,88.66,815.68,2.9
+INV-1019,2026-02-19,C,Mumbai,Household,Dish Soap,Normal,Cash,3,28.91,99.73,4.4
+INV-1020,2026-03-01,C,Mumbai,Beverages,Cold Drink,Member,Card,4,31.33,144.12,3.1
+INV-1021,2026-03-14,B,Pune,Household,Air Freshener,Member,UPI,4,97.64,390.56,4.9
+INV-1022,2026-03-04,C,Mumbai,Household,Dish Soap,Normal,UPI,1,74.04,85.14,3.7
+INV-1023,2026-03-18,C,Mumbai,Bakery,Bun,Member,Cash,5,40.2,231.16,3.7
+INV-1024,2026-03-02,C,Mumbai,Snacks,Namkeen,Normal,UPI,4,23.74,109.21,4.3
+INV-1025,2026-03-31,A,Delhi,Bakery,Cake,Member,Card,6,88.63,531.79,3.9
+INV-1026,2026-01-20,B,Pune,Snacks,Chips,Normal,Card,10,45.04,450.44,3.8
+INV-1027,2026-01-07,A,Delhi,Beverages,Bottled Water,Member,UPI,1,72.5,72.5,3.5
+INV-1028,2026-03-30,A,Delhi,Bakery,Bun,Normal,Cash,4,55.73,222.93,3.4
+INV-1029,2026-01-30,C,Mumbai,Personal Care,Soap,Normal,Card,6,45.86,316.44,2.5
+INV-1030,2026-02-01,C,Mumbai,Snacks,Chocolate,Member,UPI,7,24.97,201.0,4.2
+INV-1031,2026-03-13,C,Mumbai,Dairy,Paneer,Normal,Card,3,81.76,282.09,4.4
+INV-1032,2026-01-16,B,Pune,Personal Care,Toothpaste,Normal,Cash,7,109.61,767.27,3.7
+INV-1033,2026-03-27,B,Pune,Beverages,Bottled Water,Normal,Card,4,109.88,439.52,4.6
+INV-1034,2026-01-24,B,Pune,Personal Care,Face Wash,Member,UPI,2,24.52,49.04,3.4
+INV-1035,2026-01-11,A,Delhi,Dairy,Butter,Member,UPI,9,25.61,230.45,3.4
+INV-1036,2026-02-07,A,Delhi,Beverages,Tea Pack,Member,UPI,4,76.24,304.95,4.4
+INV-1037,2026-02-14,B,Pune,Beverages,Tea Pack,Member,Card,3,91.06,273.19,3.8
+INV-1038,2026-01-31,A,Delhi,Household,Dish Soap,Member,Card,3,53.86,161.58,3.4
+INV-1039,2026-01-05,C,Mumbai,Dairy,Milk,Member,Cash,5,122.34,703.47,4.0
+INV-1040,2026-01-14,B,Pune,Beverages,Juice,Member,UPI,2,144.45,288.89,4.5
+INV-1041,2026-02-21,C,Mumbai,Bakery,Bread,Normal,Cash,1,40.54,46.62,4.0
+INV-1042,2026-01-23,C,Mumbai,Household,Dish Soap,Normal,Cash,7,37.09,298.56,4.0
+INV-1043,2026-03-30,B,Pune,Dairy,Paneer,Member,Cash,10,86.38,863.77,4.5
+INV-1044,2026-03-19,C,Mumbai,Household,Detergent,Member,UPI,7,42.72,343.87,4.4
+INV-1045,2026-03-07,C,Mumbai,Dairy,Cheese,Normal,Cash,7,188.13,1514.47,4.8
+INV-1046,2026-03-13,B,Pune,Personal Care,Shampoo,Member,Cash,6,33.86,203.18,4.2
+INV-1047,2026-01-02,A,Delhi,Personal Care,Toothpaste,Normal,Card,10,20.44,204.41,4.0
+INV-1048,2026-02-10,C,Mumbai,Personal Care,Shampoo,Normal,UPI,9,78.98,817.46,3.5
+INV-1049,2026-03-17,A,Delhi,Dairy,Butter,Member,Card,10,93.0,929.98,4.6
+INV-1050,2026-02-17,A,Delhi,Household,Cleaner,Normal,Card,3,84.13,252.39,4.2
+INV-1051,2026-03-30,A,Delhi,Snacks,Chocolate,Member,Card,8,47.92,383.37,3.9
+INV-1052,2026-01-15,C,Mumbai,Household,Tissue Paper,Member,Cash,6,62.84,433.57,3.7
+INV-1053,2026-01-17,C,Mumbai,Beverages,Energy Drink,Member,Cash,3,150.0,517.51,4.2
+INV-1054,2026-01-08,C,Mumbai,Beverages,Juice,Normal,Card,5,120.35,692.04,3.9
+INV-1055,2026-02-21,C,Mumbai,Bakery,Cookies,Member,Cash,10,86.55,995.34,3.5
+INV-1056,2026-03-30,B,Pune,Household,Dish Soap,Normal,UPI,1,41.46,41.46,5.0
+INV-1057,2026-02-05,B,Pune,Bakery,Cake,Member,Card,7,95.44,668.1,4.5
+INV-1058,2026-03-11,A,Delhi,Dairy,Cheese,Member,Card,7,239.5,1676.49,4.2
+INV-1059,2026-01-31,A,Delhi,Beverages,Cold Drink,Normal,UPI,1,113.99,113.99,3.1
+INV-1060,2026-01-06,C,Mumbai,Bakery,Muffin,Member,UPI,9,43.64,451.67,3.7
+INV-1061,2026-02-13,B,Pune,Beverages,Bottled Water,Normal,Card,1,30.87,30.87,2.9
+INV-1062,2026-01-10,B,Pune,Beverages,Juice,Normal,Cash,3,63.32,189.96,4.1
+INV-1063,2026-01-07,C,Mumbai,Personal Care,Lotion,Member,UPI,6,124.83,861.33,3.7
+INV-1064,2026-02-10,C,Mumbai,Beverages,Tea Pack,Normal,UPI,9,105.18,1088.6,4.0
+INV-1065,2026-03-08,B,Pune,Household,Detergent,Member,Card,6,81.34,488.06,4.2
+INV-1066,2026-03-07,B,Pune,Household,Detergent,Normal,UPI,8,41.72,333.72,3.9
+INV-1067,2026-01-17,B,Pune,Beverages,Cold Drink,Member,Card,7,135.04,945.3,3.6
+INV-1068,2026-01-30,A,Delhi,Bakery,Bread,Member,Card,9,94.34,849.05,4.8
+INV-1069,2026-03-21,B,Pune,Beverages,Juice,Normal,Card,1,147.2,147.2,5.0
+INV-1070,2026-01-09,A,Delhi,Snacks,Biscuits,Member,UPI,6,31.73,190.37,4.3
+INV-1071,2026-02-19,B,Pune,Personal Care,Toothpaste,Member,UPI,4,37.99,151.97,4.6
+INV-1072,2026-02-17,C,Mumbai,Beverages,Cold Drink,Normal,Card,10,66.8,768.19,4.2
+INV-1073,2026-03-15,A,Delhi,Beverages,Bottled Water,Normal,Card,2,153.52,307.04,4.3
+INV-1074,2026-01-05,A,Delhi,Personal Care,Face Wash,Member,Cash,4,25.51,102.05,5.0
+INV-1075,2026-03-25,A,Delhi,Household,Air Freshener,Member,Card,3,42.26,126.77,4.0
+INV-1076,2026-03-12,A,Delhi,Personal Care,Soap,Member,UPI,3,26.83,80.48,3.8
+INV-1077,2026-01-29,C,Mumbai,Dairy,Yogurt,Normal,Card,7,121.4,977.3,3.7
+INV-1078,2026-03-30,B,Pune,Snacks,Chips,Member,UPI,5,57.5,287.52,4.4
+INV-1079,2026-03-22,C,Mumbai,Beverages,Tea Pack,Normal,Cash,3,83.45,287.91,3.8
+INV-1080,2026-03-22,C,Mumbai,Bakery,Bread,Member,Cash,4,100.54,462.49,3.9
+INV-1081,2026-03-23,B,Pune,Bakery,Muffin,Member,Card,8,63.26,506.08,3.6
+INV-1082,2026-03-07,C,Mumbai,Dairy,Butter,Member,Card,5,33.84,194.57,3.8
+INV-1083,2026-01-18,A,Delhi,Beverages,Energy Drink,Normal,Cash,9,67.45,607.06,3.4
+INV-1084,2026-03-24,A,Delhi,Bakery,Bread,Member,UPI,2,43.39,86.78,4.2
+INV-1085,2026-03-05,A,Delhi,Beverages,Tea Pack,Normal,Card,6,95.47,572.82,4.0
+INV-1086,2026-02-18,C,Mumbai,Bakery,Bread,Member,Cash,4,102.97,473.67,4.3
+INV-1087,2026-02-09,B,Pune,Household,Dish Soap,Normal,Cash,4,84.07,336.3,3.4
+INV-1088,2026-03-27,A,Delhi,Snacks,Chocolate,Member,UPI,5,41.61,208.05,3.7
+INV-1089,2026-03-09,B,Pune,Household,Cleaner,Normal,Cash,1,122.71,122.71,5.0
+INV-1090,2026-02-02,A,Delhi,Dairy,Yogurt,Member,UPI,3,90.93,272.79,4.3
+INV-1091,2026-03-19,C,Mumbai,Beverages,Bottled Water,Member,UPI,3,131.09,452.25,3.3
+INV-1092,2026-02-10,B,Pune,Household,Detergent,Normal,UPI,9,34.52,310.72,3.9
+INV-1093,2026-02-08,B,Pune,Beverages,Tea Pack,Normal,Cash,1,45.02,45.02,4.9
+INV-1094,2026-02-10,B,Pune,Beverages,Tea Pack,Member,Cash,2,127.8,255.59,3.7
+INV-1095,2026-02-08,C,Mumbai,Household,Detergent,Normal,Card,2,38.52,88.59,4.5
+INV-1096,2026-01-11,B,Pune,Bakery,Bread,Normal,UPI,10,104.95,1049.51,4.3
+INV-1097,2026-02-08,A,Delhi,Dairy,Paneer,Member,Card,2,70.73,141.47,3.3
+INV-1098,2026-03-06,A,Delhi,Household,Air Freshener,Member,UPI,9,106.23,956.06,4.9
+INV-1099,2026-01-13,C,Mumbai,Snacks,Popcorn,Normal,UPI,3,54.65,188.55,3.8
+INV-1100,2026-01-09,C,Mumbai,Snacks,Biscuits,Member,Card,1,12.64,14.54,3.8
+INV-1101,2026-01-16,C,Mumbai,Bakery,Bread,Member,Cash,4,89.97,413.84,3.5
+INV-1102,2026-01-30,A,Delhi,Snacks,Namkeen,Member,Cash,9,14.64,131.74,4.0
+INV-1103,2026-02-11,C,Mumbai,Snacks,Chocolate,Member,UPI,8,47.51,437.12,3.7
+INV-1104,2026-01-06,C,Mumbai,Bakery,Bun,Member,UPI,2,27.31,62.81,4.6
+INV-1105,2026-02-28,C,Mumbai,Personal Care,Soap,Member,Card,10,35.09,403.57,4.0
+INV-1106,2026-01-23,B,Pune,Personal Care,Lotion,Member,Card,9,41.15,370.38,3.8
+INV-1107,2026-03-16,A,Delhi,Snacks,Chocolate,Normal,UPI,4,37.55,150.18,3.8
+INV-1108,2026-02-01,A,Delhi,Snacks,Biscuits,Member,Cash,5,23.01,115.05,3.0
+INV-1109,2026-02-16,C,Mumbai,Dairy,Butter,Member,Card,2,49.78,114.49,3.5
+INV-1110,2026-03-17,B,Pune,Beverages,Juice,Normal,Card,1,52.6,52.6,4.4
+INV-1111,2026-03-26,A,Delhi,Snacks,Popcorn,Member,UPI,9,33.8,304.24,5.0
+INV-1112,2026-02-16,B,Pune,Beverages,Juice,Member,UPI,7,52.83,369.82,3.7
+INV-1113,2026-01-29,B,Pune,Beverages,Cold Drink,Member,UPI,2,136.84,273.67,5.0
+INV-1114,2026-03-09,A,Delhi,Beverages,Tea Pack,Normal,Cash,7,51.7,361.91,2.4
+INV-1115,2026-01-11,C,Mumbai,Beverages,Cold Drink,Normal,Cash,5,105.54,606.88,4.8
+INV-1116,2026-01-08,C,Mumbai,Snacks,Chips,Member,UPI,10,12.21,140.4,3.6
+INV-1117,2026-03-30,C,Mumbai,Household,Dish Soap,Normal,Card,9,37.89,392.12,2.6
+INV-1118,2026-03-30,B,Pune,Dairy,Paneer,Member,UPI,4,84.32,337.29,4.4
+INV-1119,2026-02-02,C,Mumbai,Household,Detergent,Member,Card,6,81.88,564.97,4.0
+INV-1120,2026-02-04,B,Pune,Personal Care,Lotion,Member,Card,10,63.06,630.64,4.9
+INV-1121,2026-01-29,C,Mumbai,Bakery,Muffin,Member,Card,4,67.12,308.77,5.0
+INV-1122,2026-02-17,A,Delhi,Beverages,Bottled Water,Member,Card,8,75.58,604.66,4.0
+INV-1123,2026-02-23,B,Pune,Household,Tissue Paper,Normal,UPI,2,117.39,234.78,4.9
+INV-1124,2026-01-08,A,Delhi,Dairy,Cheese,Member,Cash,10,160.79,1607.85,4.2
+INV-1125,2026-02-14,B,Pune,Bakery,Bread,Member,UPI,3,92.43,277.3,4.1
+INV-1126,2026-02-09,B,Pune,Dairy,Paneer,Normal,UPI,9,61.04,549.33,3.7
+INV-1127,2026-03-28,A,Delhi,Snacks,Chocolate,Normal,Cash,3,36.82,110.47,3.3
+INV-1128,2026-01-23,A,Delhi,Snacks,Popcorn,Member,Cash,9,28.72,258.51,4.4
+INV-1129,2026-02-08,B,Pune,Personal Care,Toothpaste,Member,Card,10,86.79,867.93,3.3
+INV-1130,2026-03-26,A,Delhi,Household,Tissue Paper,Member,Cash,9,49.86,448.76,3.9
+INV-1131,2026-01-15,C,Mumbai,Snacks,Namkeen,Normal,Card,6,44.51,307.09,3.1
+INV-1132,2026-02-14,B,Pune,Beverages,Bottled Water,Member,UPI,5,92.89,464.46,4.4
+INV-1133,2026-02-06,B,Pune,Beverages,Juice,Normal,Cash,2,148.15,296.3,4.3
+INV-1134,2026-01-19,B,Pune,Bakery,Bun,Member,Card,9,73.91,665.19,4.3
+INV-1135,2026-01-04,A,Delhi,Personal Care,Toothpaste,Normal,UPI,7,125.46,878.2,3.9
+INV-1136,2026-03-26,C,Mumbai,Beverages,Juice,Member,UPI,10,133.87,1539.53,5.0
+INV-1137,2026-02-21,B,Pune,Snacks,Chips,Member,Card,9,55.79,502.09,4.5
+INV-1138,2026-03-02,C,Mumbai,Personal Care,Soap,Member,Cash,4,40.83,187.82,4.8
+INV-1139,2026-03-29,A,Delhi,Bakery,Bun,Normal,Cash,2,90.55,181.1,4.0
+INV-1140,2026-03-10,B,Pune,Household,Tissue Paper,Normal,Cash,6,77.07,462.4,4.7
+INV-1141,2026-02-02,B,Pune,Dairy,Butter,Member,UPI,3,62.5,187.49,3.3
+INV-1142,2026-03-19,C,Mumbai,Household,Air Freshener,Normal,UPI,5,117.72,676.9,4.3
+INV-1143,2026-02-16,B,Pune,Personal Care,Soap,Normal,Cash,4,44.06,176.23,4.7
+INV-1144,2026-01-24,B,Pune,Beverages,Juice,Member,Card,2,33.23,66.47,4.1
+INV-1145,2026-03-14,A,Delhi,Bakery,Muffin,Normal,Cash,6,37.16,222.95,4.7
+INV-1146,2026-01-12,B,Pune,Dairy,Cheese,Normal,Card,1,234.43,234.43,3.9
+INV-1147,2026-02-28,B,Pune,Beverages,Bottled Water,Normal,Card,2,66.7,133.39,4.5
+INV-1148,2026-02-17,B,Pune,Bakery,Bun,Member,UPI,2,99.62,199.23,3.0
+INV-1149,2026-03-31,A,Delhi,Snacks,Namkeen,Normal,Card,3,31.83,95.5,3.6
+INV-1150,2026-01-02,C,Mumbai,Beverages,Energy Drink,Normal,UPI,6,54.64,376.99,5.0
+INV-1151,2026-01-06,C,Mumbai,Personal Care,Toothpaste,Normal,Card,8,72.31,665.27,3.8
+INV-1152,2026-03-12,A,Delhi,Dairy,Butter,Normal,UPI,7,114.19,799.3,4.2
+INV-1153,2026-02-08,B,Pune,Personal Care,Face Wash,Normal,Card,6,60.8,364.8,3.2
+INV-1154,2026-01-11,A,Delhi,Dairy,Butter,Member,UPI,3,101.97,305.92,4.0
+INV-1155,2026-01-10,C,Mumbai,Personal Care,Face Wash,Normal,UPI,6,49.98,344.89,5.0
+INV-1156,2026-03-09,A,Delhi,Dairy,Milk,Normal,Cash,6,117.11,702.66,3.5
+INV-1157,2026-01-25,C,Mumbai,Snacks,Biscuits,Member,UPI,4,17.37,79.91,3.6
+INV-1158,2026-01-19,C,Mumbai,Bakery,Bread,Normal,Cash,1,60.9,70.03,4.4
+INV-1159,2026-02-02,C,Mumbai,Household,Dish Soap,Member,Card,4,45.28,208.28,4.3
+INV-1160,2026-03-05,A,Delhi,Beverages,Tea Pack,Member,UPI,8,65.8,526.4,4.3
+INV-1161,2026-03-10,C,Mumbai,Dairy,Milk,Normal,Card,6,45.96,317.12,3.8
+INV-1162,2026-02-02,A,Delhi,Household,Air Freshener,Normal,Cash,10,84.42,844.19,3.7
+INV-1163,2026-02-12,A,Delhi,Beverages,Bottled Water,Normal,Card,6,27.05,162.33,4.2
+INV-1164,2026-03-11,B,Pune,Snacks,Chocolate,Member,Cash,9,15.43,138.9,3.0
+INV-1165,2026-01-29,B,Pune,Household,Cleaner,Member,UPI,2,113.44,226.88,4.8
+INV-1166,2026-03-09,C,Mumbai,Personal Care,Toothpaste,Member,UPI,4,81.27,373.84,3.0
+INV-1167,2026-03-17,C,Mumbai,Personal Care,Shampoo,Normal,UPI,1,64.32,73.96,4.5
+INV-1168,2026-02-07,B,Pune,Household,Cleaner,Member,Card,3,115.89,347.68,3.3
+INV-1169,2026-01-24,C,Mumbai,Beverages,Juice,Member,Card,6,150.39,1037.67,4.0
+INV-1170,2026-02-21,A,Delhi,Household,Air Freshener,Normal,UPI,8,59.72,477.79,4.0
+INV-1171,2026-01-19,B,Pune,Personal Care,Toothpaste,Normal,Cash,3,24.25,72.75,3.6
+INV-1172,2026-02-09,A,Delhi,Dairy,Milk,Member,UPI,8,60.87,486.96,3.7
+INV-1173,2026-03-04,C,Mumbai,Household,Dish Soap,Normal,Card,8,87.44,804.42,4.2
+INV-1174,2026-01-12,A,Delhi,Personal Care,Shampoo,Normal,UPI,3,100.28,300.84,4.7
+INV-1175,2026-01-27,A,Delhi,Beverages,Juice,Normal,Cash,3,85.3,255.89,3.8
+INV-1176,2026-03-25,B,Pune,Beverages,Energy Drink,Member,Cash,3,58.11,174.34,4.3
+INV-1177,2026-01-04,C,Mumbai,Household,Tissue Paper,Member,Card,3,61.92,213.61,4.4
+INV-1178,2026-03-19,C,Mumbai,Beverages,Juice,Normal,UPI,10,135.63,1559.74,4.2
+INV-1179,2026-03-10,C,Mumbai,Dairy,Paneer,Member,Cash,6,88.08,607.76,4.6
+INV-1180,2026-01-15,C,Mumbai,Bakery,Bun,Normal,Cash,5,94.52,543.48,4.3
+INV-1181,2026-01-22,C,Mumbai,Dairy,Yogurt,Normal,Card,10,32.96,379.07,4.7
+INV-1182,2026-01-23,B,Pune,Dairy,Paneer,Member,Cash,8,120.45,963.58,3.8
+INV-1183,2026-03-28,B,Pune,Beverages,Bottled Water,Normal,Cash,5,128.38,641.9,5.0
+INV-1184,2026-02-25,C,Mumbai,Dairy,Milk,Normal,UPI,7,72.13,580.67,4.1
+INV-1185,2026-02-04,C,Mumbai,Dairy,Paneer,Normal,Cash,7,106.66,858.59,4.3
+INV-1186,2026-02-10,B,Pune,Household,Tissue Paper,Normal,Cash,4,83.67,334.67,3.8
+INV-1187,2026-02-14,A,Delhi,Bakery,Cake,Member,UPI,7,67.9,475.3,3.7
+INV-1188,2026-02-17,C,Mumbai,Beverages,Tea Pack,Member,Cash,4,147.87,680.2,3.9
+INV-1189,2026-01-20,A,Delhi,Bakery,Bun,Normal,Cash,3,95.28,285.85,5.0
+INV-1190,2026-03-25,C,Mumbai,Beverages,Bottled Water,Normal,Card,1,149.61,172.05,2.6
+INV-1191,2026-02-27,A,Delhi,Snacks,Namkeen,Member,Cash,1,32.48,32.48,3.6
+INV-1192,2026-03-16,A,Delhi,Dairy,Paneer,Normal,Cash,6,35.51,213.08,3.6
+INV-1193,2026-01-09,C,Mumbai,Beverages,Juice,Member,UPI,2,52.53,120.82,5.0
+INV-1194,2026-02-06,A,Delhi,Beverages,Cold Drink,Normal,Cash,2,132.54,265.09,4.0
+INV-1195,2026-03-06,A,Delhi,Bakery,Bun,Member,UPI,10,64.38,643.81,3.2
+INV-1196,2026-03-04,B,Pune,Beverages,Bottled Water,Member,UPI,8,58.89,471.13,4.3
+INV-1197,2026-01-07,C,Mumbai,Bakery,Cake,Normal,UPI,9,92.79,960.43,4.5
+INV-1198,2026-01-26,A,Delhi,Bakery,Cookies,Normal,UPI,10,45.08,450.77,4.4
+INV-1199,2026-01-13,B,Pune,Snacks,Chocolate,Normal,Card,10,41.18,411.77,3.6
+INV-1200,2026-03-16,C,Mumbai,Beverages,Energy Drink,Member,UPI,5,78.17,449.5,3.4
+INV-1201,2026-02-19,C,Mumbai,Beverages,Energy Drink,Normal,Card,5,132.87,763.99,5.0
+INV-1202,2026-01-11,B,Pune,Snacks,Chocolate,Normal,Card,10,34.59,345.91,4.9
+INV-1203,2026-03-24,A,Delhi,Snacks,Chips,Normal,Card,6,34.08,204.48,4.7
+INV-1204,2026-02-02,A,Delhi,Dairy,Butter,Member,UPI,2,43.86,87.72,4.2
+INV-1205,2026-02-21,A,Delhi,Bakery,Cookies,Member,Cash,3,22.73,68.2,3.7
+INV-1206,2026-01-23,A,Delhi,Bakery,Bread,Member,Cash,4,74.53,298.13,2.8
+INV-1207,2026-03-18,C,Mumbai,Snacks,Popcorn,Normal,UPI,5,47.8,274.88,4.2
+INV-1208,2026-01-31,A,Delhi,Beverages,Energy Drink,Normal,Cash,3,100.72,302.15,4.3
+INV-1209,2026-01-19,B,Pune,Household,Air Freshener,Normal,Cash,4,117.96,471.83,4.4
+INV-1210,2026-01-04,C,Mumbai,Dairy,Milk,Normal,Cash,10,128.36,1476.08,4.0
+INV-1211,2026-02-15,B,Pune,Snacks,Biscuits,Normal,Card,2,38.04,76.08,4.9
+INV-1212,2026-01-06,A,Delhi,Dairy,Butter,Member,Cash,4,33.99,135.98,3.2
+INV-1213,2026-01-02,C,Mumbai,Bakery,Cake,Member,UPI,2,67.09,154.3,4.1
+INV-1214,2026-01-10,C,Mumbai,Beverages,Energy Drink,Normal,UPI,1,32.14,36.96,4.6
+INV-1215,2026-02-09,C,Mumbai,Snacks,Chips,Member,Cash,7,32.23,259.49,4.2
+INV-1216,2026-03-14,A,Delhi,Beverages,Bottled Water,Normal,UPI,2,142.51,285.02,4.5
+INV-1217,2026-03-27,A,Delhi,Bakery,Cookies,Normal,UPI,10,70.95,709.51,5.0
+INV-1218,2026-01-30,C,Mumbai,Dairy,Yogurt,Member,Cash,3,25.06,86.44,4.1
+INV-1219,2026-03-11,B,Pune,Bakery,Muffin,Normal,Cash,7,71.88,503.19,4.6
+INV-1220,2026-01-15,B,Pune,Snacks,Chocolate,Member,UPI,7,22.28,155.95,3.1
+INV-1221,2026-03-25,B,Pune,Beverages,Bottled Water,Member,Cash,6,132.17,793.04,3.9
+INV-1222,2026-01-21,C,Mumbai,Personal Care,Toothpaste,Normal,Cash,10,21.33,245.25,4.3
+INV-1223,2026-03-18,C,Mumbai,Snacks,Popcorn,Normal,Card,1,13.91,15.99,3.6
+INV-1224,2026-02-17,A,Delhi,Snacks,Namkeen,Member,Cash,2,46.99,93.98,2.8
+INV-1225,2026-03-29,C,Mumbai,Snacks,Namkeen,Normal,Card,10,25.61,294.52,4.4
+INV-1226,2026-03-01,A,Delhi,Beverages,Energy Drink,Normal,UPI,5,147.53,737.67,5.0
+INV-1227,2026-02-25,B,Pune,Household,Tissue Paper,Normal,UPI,6,45.38,272.27,3.3
+INV-1228,2026-02-07,C,Mumbai,Personal Care,Toothpaste,Normal,UPI,2,29.72,68.37,3.5
+INV-1229,2026-01-31,A,Delhi,Bakery,Muffin,Normal,Card,6,44.24,265.41,3.4
+INV-1230,2026-01-26,A,Delhi,Dairy,Paneer,Member,Cash,10,91.59,915.87,3.6
+INV-1231,2026-01-05,B,Pune,Beverages,Cold Drink,Member,UPI,2,114.38,228.76,3.7
+INV-1232,2026-01-30,C,Mumbai,Dairy,Butter,Member,Card,6,50.76,350.24,3.2
+INV-1233,2026-01-23,B,Pune,Beverages,Energy Drink,Member,Card,5,26.79,133.96,3.7
+INV-1234,2026-03-18,C,Mumbai,Dairy,Paneer,Member,Card,6,85.29,588.48,3.5
+INV-1235,2026-03-26,C,Mumbai,Beverages,Bottled Water,Member,Card,9,126.77,1312.04,4.0
+INV-1236,2026-02-02,B,Pune,Dairy,Yogurt,Normal,Cash,8,89.56,716.47,3.7
+INV-1237,2026-01-31,C,Mumbai,Snacks,Namkeen,Normal,UPI,8,17.34,159.5,3.3
+INV-1238,2026-03-07,A,Delhi,Household,Dish Soap,Normal,Card,4,70.38,281.52,4.0
+INV-1239,2026-01-09,A,Delhi,Beverages,Tea Pack,Member,Cash,1,90.53,90.53,4.0
+INV-1240,2026-02-07,C,Mumbai,Personal Care,Lotion,Normal,Card,3,75.5,260.47,4.3
+INV-1241,2026-03-29,C,Mumbai,Dairy,Paneer,Member,UPI,10,78.38,901.36,3.8
+INV-1242,2026-02-15,A,Delhi,Dairy,Butter,Member,Card,3,94.8,284.41,4.2
+INV-1243,2026-02-11,B,Pune,Dairy,Milk,Member,Cash,5,98.84,494.21,4.4
+INV-1244,2026-03-27,C,Mumbai,Beverages,Cold Drink,Member,Card,10,69.54,799.76,4.7
+INV-1245,2026-03-14,C,Mumbai,Bakery,Cake,Normal,Card,3,31.11,107.34,3.6
+INV-1246,2026-03-12,C,Mumbai,Bakery,Cookies,Member,Card,10,49.03,563.85,3.8
+INV-1247,2026-03-25,B,Pune,Snacks,Chips,Member,UPI,1,10.71,10.71,3.1
+INV-1248,2026-02-07,B,Pune,Beverages,Juice,Member,UPI,3,29.27,87.8,4.0
+INV-1249,2026-01-09,B,Pune,Dairy,Milk,Member,UPI,4,56.07,224.29,4.1
+INV-1250,2026-01-07,C,Mumbai,Personal Care,Soap,Normal,UPI,10,75.46,867.84,4.3
+INV-1251,2026-02-09,C,Mumbai,Household,Air Freshener,Normal,Cash,2,114.03,262.26,4.5
+INV-1252,2026-01-13,B,Pune,Personal Care,Toothpaste,Normal,UPI,1,129.37,129.37,3.6
+INV-1253,2026-02-24,A,Delhi,Household,Detergent,Normal,UPI,9,103.92,935.27,4.1
+INV-1254,2026-01-05,A,Delhi,Dairy,Paneer,Member,Card,1,69.3,69.3,3.8
+INV-1255,2026-02-08,C,Mumbai,Beverages,Tea Pack,Member,Card,10,141.19,1623.65,3.5
+INV-1256,2026-02-13,C,Mumbai,Beverages,Juice,Member,Card,6,44.73,308.67,4.2
+INV-1257,2026-03-12,A,Delhi,Beverages,Tea Pack,Normal,Cash,1,151.07,151.07,3.8
+INV-1258,2026-03-26,A,Delhi,Snacks,Namkeen,Normal,UPI,2,50.91,101.82,3.8
+INV-1259,2026-01-06,B,Pune,Snacks,Chips,Normal,Cash,3,46.05,138.16,3.8
+INV-1260,2026-01-24,A,Delhi,Snacks,Biscuits,Member,Cash,3,43.15,129.44,4.1
+INV-1261,2026-02-09,C,Mumbai,Dairy,Cheese,Member,UPI,5,282.07,1621.91,4.8
+INV-1262,2026-01-31,B,Pune,Snacks,Chocolate,Member,Cash,10,14.39,143.88,3.5
+INV-1263,2026-02-07,A,Delhi,Dairy,Milk,Member,Cash,8,69.77,558.16,4.0
+INV-1264,2026-02-10,C,Mumbai,Bakery,Cookies,Normal,UPI,1,23.29,26.79,4.1
+INV-1265,2026-03-20,A,Delhi,Personal Care,Shampoo,Member,UPI,5,102.34,511.68,5.0
+INV-1266,2026-01-17,A,Delhi,Snacks,Namkeen,Member,UPI,3,13.03,39.09,4.1
+INV-1267,2026-02-04,A,Delhi,Beverages,Cold Drink,Member,Card,4,106.5,426.02,3.9
+INV-1268,2026-02-01,A,Delhi,Dairy,Milk,Normal,Cash,6,126.28,757.69,4.3
+INV-1269,2026-02-11,A,Delhi,Dairy,Cheese,Member,Card,9,327.74,2949.67,4.0
+INV-1270,2026-02-10,A,Delhi,Bakery,Bread,Normal,Card,6,81.49,488.95,3.5
+INV-1271,2026-01-04,A,Delhi,Household,Air Freshener,Normal,UPI,1,111.25,111.25,5.0
+INV-1272,2026-03-04,A,Delhi,Bakery,Muffin,Member,Cash,5,35.99,179.94,3.4
+INV-1273,2026-01-18,B,Pune,Personal Care,Shampoo,Member,Cash,1,104.06,104.06,3.5
+INV-1274,2026-03-22,C,Mumbai,Snacks,Biscuits,Member,Cash,4,24.96,114.8,3.5
+INV-1275,2026-03-10,B,Pune,Bakery,Bread,Normal,Card,4,100.65,402.62,4.6
+INV-1276,2026-03-16,B,Pune,Dairy,Yogurt,Normal,Cash,6,67.43,404.56,2.6
+INV-1277,2026-01-26,B,Pune,Dairy,Cheese,Member,Cash,2,219.86,439.72,2.9
+INV-1278,2026-02-05,C,Mumbai,Personal Care,Lotion,Member,UPI,1,27.37,31.47,4.1
+INV-1279,2026-02-21,C,Mumbai,Beverages,Tea Pack,Normal,Card,2,50.76,116.74,4.0
+INV-1280,2026-02-20,A,Delhi,Household,Tissue Paper,Normal,Cash,2,64.98,129.96,5.0
+INV-1281,2026-01-07,A,Delhi,Beverages,Bottled Water,Normal,UPI,7,47.14,329.99,4.7
+INV-1282,2026-02-18,A,Delhi,Beverages,Tea Pack,Member,UPI,9,133.62,1202.57,3.7
+INV-1283,2026-02-08,A,Delhi,Beverages,Tea Pack,Normal,Card,8,96.28,770.2,4.0
+INV-1284,2026-01-11,B,Pune,Personal Care,Toothpaste,Member,Card,2,111.38,222.75,4.0
+INV-1285,2026-02-07,B,Pune,Bakery,Cookies,Member,Card,9,42.38,381.44,4.2
+INV-1286,2026-01-20,A,Delhi,Dairy,Yogurt,Member,UPI,4,47.59,190.38,2.7
+INV-1287,2026-03-18,B,Pune,Beverages,Energy Drink,Member,UPI,10,115.2,1152.02,4.0
+INV-1288,2026-03-18,B,Pune,Beverages,Juice,Member,Cash,8,153.33,1226.67,4.5
+INV-1289,2026-01-01,A,Delhi,Bakery,Muffin,Normal,Cash,6,50.53,303.19,3.9
+INV-1290,2026-02-12,C,Mumbai,Beverages,Bottled Water,Normal,Cash,2,97.18,223.52,4.0
+INV-1291,2026-02-20,A,Delhi,Household,Cleaner,Member,UPI,6,45.96,275.78,4.9
+INV-1292,2026-02-05,C,Mumbai,Bakery,Bun,Normal,Card,10,55.44,637.53,4.9
+INV-1293,2026-03-25,A,Delhi,Snacks,Biscuits,Member,UPI,9,13.37,120.32,3.9
+INV-1294,2026-01-24,C,Mumbai,Beverages,Cold Drink,Member,Cash,10,119.34,1372.42,4.0
+INV-1295,2026-02-22,C,Mumbai,Household,Air Freshener,Member,Cash,9,95.43,987.67,3.6
+INV-1296,2026-01-01,C,Mumbai,Snacks,Chips,Normal,Cash,7,31.86,256.44,4.4
+INV-1297,2026-02-21,C,Mumbai,Snacks,Biscuits,Member,Card,9,34.07,352.61,3.6
+INV-1298,2026-03-11,C,Mumbai,Snacks,Biscuits,Normal,Cash,7,46.01,370.39,3.5
+INV-1299,2026-03-20,C,Mumbai,Beverages,Cold Drink,Normal,UPI,10,93.56,1075.96,4.9
+INV-1300,2026-03-07,C,Mumbai,Beverages,Cold Drink,Normal,Card,8,132.57,1219.62,3.6
+INV-1301,2026-02-16,A,Delhi,Household,Dish Soap,Member,UPI,4,95.95,383.79,4.1
+INV-1302,2026-01-21,B,Pune,Beverages,Cold Drink,Normal,UPI,4,147.74,590.95,3.1
+INV-1303,2026-03-11,B,Pune,Household,Tissue Paper,Normal,UPI,9,60.25,542.26,3.0
+INV-1304,2026-03-31,C,Mumbai,Personal Care,Shampoo,Normal,Cash,5,25.6,147.22,4.3
+INV-1305,2026-02-14,B,Pune,Beverages,Bottled Water,Member,Cash,7,131.53,920.7,4.5
+INV-1306,2026-03-12,B,Pune,Household,Air Freshener,Normal,Cash,3,25.6,76.8,3.7
+INV-1307,2026-01-11,C,Mumbai,Snacks,Chocolate,Member,UPI,9,30.99,320.73,3.2
+INV-1308,2026-03-14,A,Delhi,Beverages,Cold Drink,Member,UPI,3,96.32,288.96,4.8
+INV-1309,2026-01-14,A,Delhi,Bakery,Cake,Normal,Cash,5,97.54,487.69,3.4
+INV-1310,2026-03-23,B,Pune,Bakery,Muffin,Normal,UPI,7,74.33,520.33,5.0
+INV-1311,2026-01-02,B,Pune,Household,Dish Soap,Normal,Card,4,59.61,238.46,4.5
+INV-1312,2026-02-25,A,Delhi,Dairy,Paneer,Member,Cash,3,78.03,234.09,3.6
+INV-1313,2026-02-14,B,Pune,Dairy,Milk,Normal,Cash,3,79.76,239.29,3.7
+INV-1314,2026-02-25,B,Pune,Bakery,Bun,Member,UPI,1,42.3,42.3,4.7
+INV-1315,2026-02-24,B,Pune,Bakery,Cookies,Member,UPI,7,63.91,447.36,5.0
+INV-1316,2026-02-03,B,Pune,Bakery,Bread,Normal,Cash,10,21.34,213.43,4.9
+INV-1317,2026-03-19,C,Mumbai,Snacks,Namkeen,Member,Cash,9,44.84,464.06,3.9
+INV-1318,2026-01-19,A,Delhi,Household,Tissue Paper,Member,Card,1,40.44,40.44,4.6
+INV-1319,2026-03-22,C,Mumbai,Dairy,Cheese,Normal,UPI,7,290.5,2338.54,3.5
+INV-1320,2026-03-17,C,Mumbai,Personal Care,Toothpaste,Normal,Cash,1,64.75,74.47,4.2
+INV-1321,2026-01-03,B,Pune,Dairy,Yogurt,Member,Card,5,102.88,514.4,2.9
+INV-1322,2026-01-08,B,Pune,Bakery,Bread,Normal,Card,4,95.36,381.46,4.2
+INV-1323,2026-03-19,B,Pune,Snacks,Biscuits,Normal,Cash,4,19.87,79.5,4.0
+INV-1324,2026-02-01,C,Mumbai,Personal Care,Soap,Normal,Card,3,122.5,422.63,4.3
+INV-1325,2026-01-08,C,Mumbai,Dairy,Milk,Normal,Cash,10,46.54,535.26,3.9
+INV-1326,2026-03-06,C,Mumbai,Snacks,Chips,Member,Cash,5,33.22,191.02,3.4
+INV-1327,2026-03-19,B,Pune,Bakery,Cookies,Member,Cash,3,68.86,206.59,4.8
+INV-1328,2026-02-05,C,Mumbai,Household,Detergent,Normal,Card,7,108.87,876.37,4.4
+INV-1329,2026-02-05,A,Delhi,Dairy,Yogurt,Normal,UPI,3,121.96,365.89,3.7
+INV-1330,2026-02-05,C,Mumbai,Household,Air Freshener,Member,Card,4,61.38,282.34,3.4
+INV-1331,2026-02-12,A,Delhi,Beverages,Tea Pack,Normal,Card,4,99.73,398.91,3.8
+INV-1332,2026-01-06,C,Mumbai,Snacks,Biscuits,Normal,Cash,6,35.05,241.84,5.0
+INV-1333,2026-01-14,C,Mumbai,Household,Tissue Paper,Normal,UPI,3,109.63,378.23,4.8
+INV-1334,2026-01-06,A,Delhi,Beverages,Energy Drink,Normal,Cash,7,58.17,407.16,4.0
+INV-1335,2026-01-15,C,Mumbai,Personal Care,Lotion,Normal,UPI,2,116.23,267.34,3.9
+INV-1336,2026-01-02,A,Delhi,Household,Cleaner,Member,Cash,7,75.94,531.56,3.4
+INV-1337,2026-01-16,C,Mumbai,Personal Care,Toothpaste,Normal,Cash,4,45.29,208.35,3.4
+INV-1338,2026-02-06,A,Delhi,Beverages,Tea Pack,Member,Card,2,136.87,273.75,3.6
+INV-1339,2026-03-14,C,Mumbai,Snacks,Chips,Member,Card,10,35.61,409.57,3.8
+INV-1340,2026-03-05,A,Delhi,Bakery,Bun,Member,Cash,8,31.62,252.93,4.0
+INV-1341,2026-01-25,C,Mumbai,Snacks,Biscuits,Member,UPI,6,26.7,184.26,4.2
+INV-1342,2026-03-19,C,Mumbai,Bakery,Bread,Normal,UPI,6,27.91,192.61,3.9
+INV-1343,2026-01-17,B,Pune,Household,Tissue Paper,Normal,UPI,8,41.66,333.27,4.8
+INV-1344,2026-02-15,C,Mumbai,Bakery,Muffin,Normal,Cash,9,26.87,278.07,4.8
+INV-1345,2026-02-28,C,Mumbai,Bakery,Cookies,Normal,UPI,5,64.63,371.64,3.3
+INV-1346,2026-01-26,C,Mumbai,Beverages,Bottled Water,Normal,Cash,10,82.88,953.17,2.3
+INV-1347,2026-01-05,A,Delhi,Household,Detergent,Normal,Card,2,113.18,226.36,3.9
+INV-1348,2026-01-20,B,Pune,Snacks,Chips,Member,UPI,3,16.76,50.28,4.1
+INV-1349,2026-03-03,A,Delhi,Beverages,Juice,Normal,Cash,3,114.95,344.84,3.9
+INV-1350,2026-02-17,C,Mumbai,Household,Air Freshener,Normal,Cash,1,97.68,112.33,3.7
+INV-1351,2026-03-11,A,Delhi,Dairy,Yogurt,Normal,Card,8,94.74,757.95,3.5
+INV-1352,2026-03-23,B,Pune,Snacks,Chocolate,Member,Cash,2,22.24,44.48,4.6
+INV-1353,2026-03-04,B,Pune,Beverages,Cold Drink,Member,UPI,3,138.52,415.56,3.0
+INV-1354,2026-02-24,B,Pune,Dairy,Yogurt,Normal,UPI,6,67.81,406.84,4.4
+INV-1355,2026-03-08,B,Pune,Personal Care,Shampoo,Member,UPI,10,127.88,1278.83,3.6
+INV-1356,2026-02-01,C,Mumbai,Bakery,Bread,Member,Cash,3,58.35,201.32,4.3
+INV-1357,2026-02-03,C,Mumbai,Bakery,Cookies,Member,Cash,6,42.99,296.63,4.3
+INV-1358,2026-01-07,B,Pune,Dairy,Yogurt,Normal,UPI,3,43.04,129.11,4.2
+INV-1359,2026-02-08,B,Pune,Dairy,Yogurt,Normal,UPI,3,61.83,185.48,3.9
+INV-1360,2026-03-03,C,Mumbai,Personal Care,Toothpaste,Normal,Card,7,67.48,543.25,4.3
+INV-1361,2026-02-07,A,Delhi,Dairy,Butter,Member,Card,5,31.47,157.34,3.4
+INV-1362,2026-03-21,A,Delhi,Personal Care,Soap,Member,UPI,1,88.36,88.36,3.2
+INV-1363,2026-02-17,A,Delhi,Beverages,Juice,Member,UPI,4,77.17,308.68,3.1
+INV-1364,2026-02-05,C,Mumbai,Snacks,Biscuits,Member,UPI,4,37.42,172.13,4.4
+INV-1365,2026-03-30,B,Pune,Beverages,Cold Drink,Normal,Card,9,44.05,396.46,5.0
+INV-1366,2026-02-09,C,Mumbai,Beverages,Juice,Normal,Card,10,51.52,592.5,3.9
+INV-1367,2026-02-04,C,Mumbai,Beverages,Tea Pack,Normal,Cash,5,154.62,889.06,4.3
+INV-1368,2026-01-11,B,Pune,Personal Care,Soap,Member,Card,6,97.48,584.9,4.5
+INV-1369,2026-03-18,C,Mumbai,Beverages,Bottled Water,Member,Cash,3,56.74,195.74,4.9
+INV-1370,2026-02-07,C,Mumbai,Beverages,Tea Pack,Member,Card,2,112.64,259.07,4.4
+INV-1371,2026-02-23,A,Delhi,Dairy,Butter,Member,Card,6,96.7,580.21,4.0
+INV-1372,2026-01-15,B,Pune,Bakery,Cookies,Member,UPI,5,47.33,236.67,4.1
+INV-1373,2026-01-16,B,Pune,Beverages,Tea Pack,Member,Card,10,130.93,1309.34,4.5
+INV-1374,2026-02-12,A,Delhi,Household,Detergent,Member,Cash,10,111.91,1119.06,4.1
+INV-1375,2026-01-15,A,Delhi,Snacks,Popcorn,Member,UPI,7,26.82,187.73,3.6
+INV-1376,2026-01-31,C,Mumbai,Household,Air Freshener,Normal,UPI,10,30.58,351.67,3.5
+INV-1377,2026-01-17,B,Pune,Dairy,Milk,Member,Card,10,83.12,831.23,4.0
+INV-1378,2026-02-25,B,Pune,Personal Care,Lotion,Normal,Cash,6,110.15,660.89,5.0
+INV-1379,2026-01-09,C,Mumbai,Snacks,Popcorn,Normal,UPI,8,23.91,219.98,3.4
+INV-1380,2026-01-13,B,Pune,Beverages,Tea Pack,Normal,Cash,6,45.84,275.06,3.6
+INV-1381,2026-02-12,C,Mumbai,Snacks,Biscuits,Normal,UPI,1,38.15,43.87,4.5
+INV-1382,2026-02-05,C,Mumbai,Beverages,Energy Drink,Member,Cash,9,102.23,1058.11,4.8
+INV-1383,2026-01-08,B,Pune,Snacks,Chocolate,Normal,UPI,4,15.54,62.15,3.9
+INV-1384,2026-02-22,B,Pune,Household,Dish Soap,Normal,Cash,7,49.25,344.78,3.3
+INV-1385,2026-03-08,C,Mumbai,Beverages,Juice,Normal,Card,4,76.12,350.16,4.3
+INV-1386,2026-02-04,C,Mumbai,Beverages,Juice,Normal,Card,3,136.76,471.82,4.2
+INV-1387,2026-03-30,C,Mumbai,Beverages,Cold Drink,Normal,Card,2,54.91,126.3,4.0
+INV-1388,2026-02-05,A,Delhi,Beverages,Bottled Water,Normal,Cash,7,74.36,520.54,4.2
+INV-1389,2026-02-27,C,Mumbai,Personal Care,Face Wash,Normal,UPI,4,70.71,325.26,3.9
+INV-1390,2026-01-18,C,Mumbai,Beverages,Tea Pack,Normal,Card,7,126.77,1020.49,4.8
+INV-1391,2026-02-23,A,Delhi,Beverages,Cold Drink,Member,UPI,3,60.09,180.26,4.0
+INV-1392,2026-02-17,B,Pune,Dairy,Cheese,Normal,Card,5,190.93,954.65,3.8
+INV-1393,2026-03-20,C,Mumbai,Household,Cleaner,Normal,UPI,1,95.97,110.37,2.8
+INV-1394,2026-03-15,A,Delhi,Snacks,Chocolate,Member,Card,3,21.1,63.29,3.7
+INV-1395,2026-02-10,B,Pune,Dairy,Yogurt,Normal,Cash,5,42.58,212.89,2.8
+INV-1396,2026-03-26,C,Mumbai,Personal Care,Shampoo,Member,Card,5,25.22,145.03,4.0
+INV-1397,2026-03-10,A,Delhi,Beverages,Tea Pack,Normal,Card,8,149.72,1197.75,3.3
+INV-1398,2026-02-23,B,Pune,Bakery,Muffin,Member,UPI,2,99.7,199.41,3.5
+INV-1399,2026-01-15,B,Pune,Dairy,Yogurt,Normal,UPI,2,89.57,179.14,3.8
+INV-1400,2026-01-25,B,Pune,Beverages,Tea Pack,Member,UPI,4,68.06,272.25,3.4
+INV-1401,2026-03-26,C,Mumbai,Beverages,Bottled Water,Member,Cash,8,114.56,1053.92,3.6
+INV-1402,2026-01-04,C,Mumbai,Beverages,Juice,Normal,UPI,8,123.93,1140.18,3.8
+INV-1403,2026-03-31,A,Delhi,Dairy,Milk,Member,Cash,5,39.03,195.16,4.1
+INV-1404,2026-01-28,C,Mumbai,Bakery,Bread,Member,UPI,8,92.97,855.3,3.0
+INV-1405,2026-01-30,C,Mumbai,Beverages,Juice,Member,UPI,5,49.2,282.89,3.7
+INV-1406,2026-01-06,A,Delhi,Dairy,Yogurt,Member,Cash,10,126.08,1260.8,4.7
+INV-1407,2026-01-07,C,Mumbai,Beverages,Energy Drink,Normal,Cash,6,49.51,341.64,3.6
+INV-1408,2026-03-04,A,Delhi,Bakery,Muffin,Member,Cash,10,77.63,776.31,4.6
+INV-1409,2026-01-24,C,Mumbai,Snacks,Chips,Normal,UPI,8,56.85,523.03,4.1
+INV-1410,2026-02-24,C,Mumbai,Beverages,Tea Pack,Member,UPI,8,137.33,1263.43,3.6
+INV-1411,2026-02-28,C,Mumbai,Snacks,Chips,Member,Card,3,45.0,155.24,4.3
+INV-1412,2026-02-17,A,Delhi,Beverages,Bottled Water,Normal,Cash,10,124.0,1239.96,4.2
+INV-1413,2026-01-06,C,Mumbai,Dairy,Paneer,Member,UPI,3,20.4,70.37,4.7
+INV-1414,2026-02-24,A,Delhi,Bakery,Bun,Member,Cash,8,70.17,561.35,3.5
+INV-1415,2026-03-15,A,Delhi,Dairy,Cheese,Normal,Cash,6,206.62,1239.73,4.1
+INV-1416,2026-01-22,A,Delhi,Household,Cleaner,Normal,Card,7,40.46,283.21,3.5
+INV-1417,2026-01-15,C,Mumbai,Snacks,Chips,Member,Cash,6,15.0,103.48,4.3
+INV-1418,2026-01-12,A,Delhi,Dairy,Yogurt,Normal,Cash,4,118.81,475.23,3.4
+INV-1419,2026-03-14,C,Mumbai,Snacks,Chips,Normal,Card,3,27.28,94.11,2.9
+INV-1420,2026-03-14,C,Mumbai,Snacks,Namkeen,Member,Cash,3,34.45,118.85,3.1
+INV-1421,2026-01-08,A,Delhi,Snacks,Biscuits,Normal,UPI,1,12.15,12.15,3.8
+INV-1422,2026-01-29,A,Delhi,Dairy,Cheese,Normal,UPI,3,289.78,869.34,4.6
+INV-1423,2026-03-05,A,Delhi,Bakery,Muffin,Normal,Card,6,80.34,482.06,3.8
+INV-1424,2026-01-15,C,Mumbai,Dairy,Paneer,Member,UPI,2,93.11,214.15,4.6
+INV-1425,2026-02-07,C,Mumbai,Bakery,Bread,Member,Card,2,73.42,168.87,4.3
+INV-1426,2026-03-28,A,Delhi,Bakery,Cookies,Normal,Cash,6,61.78,370.7,4.0
+INV-1427,2026-03-26,C,Mumbai,Snacks,Namkeen,Member,UPI,2,11.32,26.05,4.4
+INV-1428,2026-02-17,A,Delhi,Beverages,Juice,Member,Cash,1,102.95,102.95,3.7
+INV-1429,2026-01-06,C,Mumbai,Snacks,Namkeen,Normal,UPI,5,24.59,141.42,3.5
+INV-1430,2026-01-19,C,Mumbai,Dairy,Milk,Normal,Cash,1,67.74,77.91,3.2
+INV-1431,2026-02-15,C,Mumbai,Dairy,Paneer,Member,Cash,9,113.36,1173.33,3.8
+INV-1432,2026-03-14,C,Mumbai,Beverages,Cold Drink,Member,Card,3,72.67,250.71,4.1
+INV-1433,2026-03-15,C,Mumbai,Snacks,Biscuits,Member,UPI,8,27.01,248.46,4.0
+INV-1434,2026-02-17,A,Delhi,Bakery,Bun,Normal,Card,8,70.12,560.94,3.8
+INV-1435,2026-02-14,A,Delhi,Beverages,Cold Drink,Member,Card,3,67.76,203.29,5.0
+INV-1436,2026-01-12,A,Delhi,Bakery,Bread,Member,Card,7,47.04,329.25,3.2
+INV-1437,2026-02-28,B,Pune,Dairy,Milk,Member,Card,4,96.34,385.38,4.3
+INV-1438,2026-03-01,C,Mumbai,Beverages,Tea Pack,Normal,Card,9,46.21,478.31,4.1
+INV-1439,2026-01-26,C,Mumbai,Dairy,Paneer,Normal,Cash,1,124.97,143.71,4.3
+INV-1440,2026-03-21,C,Mumbai,Beverages,Bottled Water,Normal,Card,7,96.37,775.76,3.9
+INV-1441,2026-01-03,A,Delhi,Bakery,Bread,Normal,Cash,7,102.8,719.6,4.5
+INV-1442,2026-02-14,C,Mumbai,Beverages,Cold Drink,Member,Cash,7,109.24,879.34,4.2
+INV-1443,2026-02-16,A,Delhi,Household,Cleaner,Member,Card,5,105.31,526.57,2.9
+INV-1444,2026-02-09,A,Delhi,Bakery,Bun,Member,UPI,2,63.45,126.9,3.3
+INV-1445,2026-03-18,C,Mumbai,Household,Air Freshener,Normal,UPI,1,26.02,29.92,3.9
+INV-1446,2026-02-08,C,Mumbai,Dairy,Milk,Member,Cash,2,78.15,179.75,4.2
+INV-1447,2026-03-30,C,Mumbai,Snacks,Popcorn,Member,UPI,10,37.88,435.62,3.7
+INV-1448,2026-01-05,A,Delhi,Dairy,Butter,Normal,UPI,4,20.78,83.12,3.4
+INV-1449,2026-03-03,C,Mumbai,Dairy,Cheese,Normal,UPI,1,217.23,249.82,3.1
+INV-1450,2026-01-27,A,Delhi,Bakery,Bun,Member,Cash,6,20.08,120.51,3.8
+INV-1451,2026-03-13,C,Mumbai,Personal Care,Lotion,Member,Cash,1,22.25,25.59,3.9
+INV-1452,2026-03-13,C,Mumbai,Dairy,Yogurt,Normal,UPI,8,107.23,986.54,3.3
+INV-1453,2026-02-19,A,Delhi,Dairy,Paneer,Member,Card,8,69.18,553.47,3.8
+INV-1454,2026-01-08,A,Delhi,Household,Dish Soap,Normal,Card,10,117.87,1178.72,4.6
+INV-1455,2026-03-09,A,Delhi,Snacks,Popcorn,Normal,Cash,2,45.0,90.0,4.3
+INV-1456,2026-02-21,C,Mumbai,Snacks,Biscuits,Normal,Card,6,10.12,69.85,4.1
+INV-1457,2026-02-05,B,Pune,Bakery,Bun,Normal,Card,4,84.46,337.82,4.7
+INV-1458,2026-02-25,C,Mumbai,Beverages,Energy Drink,Normal,Card,7,118.36,952.82,4.2
+INV-1459,2026-03-05,C,Mumbai,Beverages,Energy Drink,Normal,Cash,7,149.68,1204.92,3.8
+INV-1460,2026-02-24,B,Pune,Bakery,Bun,Normal,Cash,7,34.63,242.44,3.8
+INV-1461,2026-02-15,A,Delhi,Beverages,Tea Pack,Member,UPI,8,74.52,596.18,3.8
+INV-1462,2026-02-26,C,Mumbai,Household,Cleaner,Member,Card,5,25.12,144.42,4.4
+INV-1463,2026-02-23,B,Pune,Household,Air Freshener,Member,UPI,8,43.97,351.77,3.9
+INV-1464,2026-03-29,B,Pune,Snacks,Namkeen,Member,Card,9,21.26,191.36,4.3
+INV-1465,2026-03-19,C,Mumbai,Beverages,Tea Pack,Normal,UPI,5,135.76,780.59,3.8
+INV-1466,2026-02-24,C,Mumbai,Dairy,Cheese,Normal,Card,8,317.39,2920.02,4.7
+INV-1467,2026-03-29,C,Mumbai,Personal Care,Toothpaste,Normal,Cash,3,40.29,139.0,4.6
+INV-1468,2026-01-26,A,Delhi,Household,Tissue Paper,Member,UPI,4,100.0,400.02,3.4
+INV-1469,2026-01-24,B,Pune,Dairy,Milk,Normal,UPI,5,110.21,551.06,3.9
+INV-1470,2026-01-11,B,Pune,Household,Air Freshener,Normal,Cash,5,95.86,479.3,4.1
+INV-1471,2026-03-14,B,Pune,Household,Dish Soap,Member,Cash,5,50.72,253.61,3.2
+INV-1472,2026-03-03,A,Delhi,Beverages,Bottled Water,Normal,Cash,10,138.03,1380.29,3.8
+INV-1473,2026-01-20,A,Delhi,Beverages,Juice,Normal,UPI,10,90.16,901.57,3.8
+INV-1474,2026-01-02,A,Delhi,Beverages,Energy Drink,Normal,UPI,2,54.35,108.7,3.1
+INV-1475,2026-02-02,B,Pune,Snacks,Popcorn,Member,UPI,5,44.73,223.63,3.2
+INV-1476,2026-03-11,B,Pune,Bakery,Cake,Normal,Card,3,58.33,174.98,4.2
+INV-1477,2026-01-18,C,Mumbai,Bakery,Bun,Member,Cash,2,74.63,171.65,3.5
+INV-1478,2026-02-15,C,Mumbai,Dairy,Butter,Normal,UPI,6,26.8,184.92,4.5
+INV-1479,2026-03-15,B,Pune,Beverages,Bottled Water,Member,UPI,2,28.93,57.85,4.1
+INV-1480,2026-03-23,B,Pune,Dairy,Milk,Normal,UPI,4,47.18,188.71,3.3
+INV-1481,2026-01-08,A,Delhi,Beverages,Juice,Member,Card,9,66.3,596.66,4.0
+INV-1482,2026-01-23,B,Pune,Beverages,Juice,Normal,Card,3,143.08,429.25,3.2
+INV-1483,2026-02-04,B,Pune,Beverages,Bottled Water,Normal,Card,10,41.72,417.17,3.4
+INV-1484,2026-03-20,A,Delhi,Dairy,Cheese,Member,Card,4,309.31,1237.25,4.3
+INV-1485,2026-02-08,B,Pune,Bakery,Bread,Normal,UPI,10,34.54,345.35,4.6
+INV-1486,2026-02-26,B,Pune,Dairy,Milk,Member,UPI,10,87.66,876.65,3.0
+INV-1487,2026-02-08,A,Delhi,Snacks,Chips,Member,UPI,10,47.6,475.98,3.7
+INV-1488,2026-01-08,B,Pune,Dairy,Yogurt,Normal,Cash,9,46.85,421.62,3.6
+INV-1489,2026-03-08,B,Pune,Dairy,Cheese,Normal,Cash,9,234.64,2111.72,5.0
+INV-1490,2026-02-22,C,Mumbai,Bakery,Bun,Normal,Cash,9,90.75,939.27,4.7
+INV-1491,2026-03-18,C,Mumbai,Bakery,Muffin,Member,Cash,7,63.77,513.35,4.1
+INV-1492,2026-02-10,C,Mumbai,Personal Care,Face Wash,Normal,Cash,3,98.06,338.3,3.8
+INV-1493,2026-03-29,B,Pune,Snacks,Namkeen,Member,Cash,8,18.36,146.92,4.1
+INV-1494,2026-01-11,C,Mumbai,Dairy,Yogurt,Normal,Card,3,40.79,140.71,5.0
+INV-1495,2026-01-28,B,Pune,Beverages,Energy Drink,Member,UPI,8,138.93,1111.45,3.9
+INV-1496,2026-01-22,B,Pune,Dairy,Cheese,Member,UPI,8,218.45,1747.59,4.3
+INV-1497,2026-01-08,C,Mumbai,Personal Care,Shampoo,Member,UPI,5,55.96,321.78,3.6
+INV-1498,2026-02-06,B,Pune,Snacks,Biscuits,Normal,Cash,4,43.1,172.41,3.4
+INV-1499,2026-02-14,B,Pune,Household,Air Freshener,Normal,UPI,4,103.2,412.82,3.9
